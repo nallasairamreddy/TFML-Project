@@ -1,0 +1,16 @@
+{
+    "class_names": [
+        "B",
+        "O",
+        "E"
+    ],
+    "best_hidden_dim": 19,
+    "best_test_accuracy": 0.7666666507720947,
+    "q1a_hidden_dim": 3,
+    "noise_range": [
+        -5.0,
+        5.0
+    ],
+    "samples_per_class": 100,
+    "total_samples": 300
+}
